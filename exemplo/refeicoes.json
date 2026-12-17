@@ -1,0 +1,5 @@
+{"meals":[
+ {"id":"M1","name":"Breakfast","plannedTime":"07:30","eatenAt":"07:35","hungerBefore":6,"fullnessAfter":7,"minutes":22,"distractions":[],"waterGlasses":1},
+ {"id":"M3","name":"Lunch","plannedTime":"12:30","eatenAt":"12:25","hungerBefore":7,"fullnessAfter":8,"minutes":28,"distractions":["conversation"],"waterGlasses":2},
+ {"id":"M5","name":"Dinner","plannedTime":"19:30","eatenAt":"20:15","hungerBefore":9,"fullnessAfter":9,"minutes":12,"distractions":["tv","phone","laptop"],"waterGlasses":1}
+]}
